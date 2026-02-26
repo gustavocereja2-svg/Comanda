@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#2196f3">
+    <title>comandinha legal</title>
+</head>
+
+<body>
+    <main>
+        <div id="produtos">
+
+    <div class="produto" data-preco="49.90">
+        <p>Rodízio por pessoa R$49,90</p>
+        <button class="btnMenos">-</button>
+        <p class="valor"></p>
+        <button class="btnMais">+</button>
+    </div>
+
+    <div class="produto" data-preco="7">
+        <p>Refrigerante lata R$7,00</p>
+        <button class="btnMenos">-</button>
+        <p class="valor"></p>
+        <button class="btnMais">+</button>
+    </div>
+
+    <div class="produto" data-preco="12">
+        <p>Suco natural R$12,00</p>
+        <button class="btnMenos">-</button>
+        <p class="valor"></p>
+        <button class="btnMais">+</button>
+    </div>
+
+    <div class="produto" data-preco="8">
+        <p>Água R$8,00</p>
+        <button class="btnMenos">-</button>
+        <p class="valor"></p>
+        <button class="btnMais">+</button>
+    </div>
+
+    <div class="produto" data-preco="14">
+        <p>Cerveja R$14,00</p>
+        <button class="btnMenos">-</button>
+        <p class="valor"></p>
+        <button class="btnMais">+</button>
+    </div>
+
+    <div class="produto" data-preco="18">
+        <p>Caipirinha R$18,00</p>
+        <button class="btnMenos">-</button>
+        <p class="valor"></p>
+        <button class="btnMais">+</button>
+    </div>
+
+    <div class="produto" data-preco="16">
+        <p>Sobremesa R$16,00</p>
+        <button class="btnMenos">-</button>
+        <p class="valor"></p>
+        <button class="btnMais">+</button>
+    </div>
+
+    <div id="btnPes">
+        <p>Quantidade de Pessoas</p>
+        <button class="btnMenos">-</button>
+        <p class="valor"></p>
+        <button class="btnMais">+</button>
+    </div>
+
+    <div id="btn">
+        <button id="btnConfirmar">Confirmar</button>
+    </div>
+
+    <p id="resultado"></p>
+    <p id="resultado2"></p>
+
+</div>
+    </main>
+
+    
+</body>
+
+<script src="script.js"></script>
+
+<script>
+
+    if('serviceWorker' in navigator){
+        navigator.serviceWorker.register('./service-worker.js')
+            .then(() => console.log('Service Worker registrado com sucesso!!!'))
+            .catch(err => console.log('Erro no registro do Service Worker:', err));
+    }
+</script>
+</html>

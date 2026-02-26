@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #7c150e, #c8624d);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER PRINCIPAL */
+#produtos {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    width: 500px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* TÍTULO OPCIONAL */
+#produtos::before {
+    content: "COMANDA";
+    display: block;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #8c0b0b;
+}
+
+/* PRODUTOS */
+.produto, #btnPes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f7f7f7;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.produto:hover, #btnPes:hover {
+    background: #eeeeee;
+}
+
+/* NOME PRODUTO */
+.produto p:first-child,
+#btnPes p:first-child {
+    width: 140px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* VALOR */
+.valor {
+    width: 35px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #0c1714;
+}
+
+/* BOTÕES */
+button {
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #8c0b0b;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #a54040;
+    transform: scale(1.05);
+}
+
+/* ÁREA DOS BOTÕES */
+#btn {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* BOTÃO CONFIRMAR */
+#btnConfirmar {
+    flex: 1;
+    height: 45px;
+    background: #42710c;
+}
+
+#btnConfirmar:hover {
+    background: #4c9c0b;
+}
+
+/* BOTÃO FINALIZAR */
+#btnFinal {
+    flex: 1;
+    height: 45px;
+    background: #4caf50;
+}
+
+#btnFinal:hover {
+    background: #388e3c;
+}
+
+/* RESULTADOS */
+#resultado, #resultado2 {
+    margin-top: 12px;
+    padding: 10px;
+    background: #f1f1f1;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
+
+/* RESPONSIVO */
+@media (max-width: 450px) {
+    #produtos {
+        width: 95%;
+    }
+}
